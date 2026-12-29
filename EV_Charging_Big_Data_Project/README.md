@@ -2,15 +2,6 @@
 
 **Intelligence in Every Charge.** — EV Charging Demand & Profit Prediction Platform
 
-**Student:** Mian Muhammad Zayed  
-**Program:** BS Data Science (Session 2023–2027)  
-**Institution:** Institute of Management Sciences (IMSciences), Peshawar, Pakistan  
-**Course:** Big Data Analytics  
-**Instructor:** Faiza Bibi  
-**Submission Deadline:** 31 December 2026  
-
----
-
 ## Project Overview
 
 This repository implements an end-to-end Big Data Analytics project analyzing historical Electric Vehicle (EV) charging sessions from the **City of Boulder, Colorado Open Data** portal (referenced in *Scientific Reports*, 2026, DOI: `10.1038/s41598-026-79166-x`).
@@ -103,9 +94,5 @@ EV_Charging_Big_Data_Project/
     └── README.md                  # [Stage 1] Screenshot rules & naming
 ```
 
----
-ites `data/raw/boulder_ev_charging_raw.csv`, and prints/saves a JSON inspection report to `data/output/raw_dataset_audit.json`.
-
----
 
 
