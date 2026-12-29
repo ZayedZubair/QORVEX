@@ -1,80 +1,102 @@
-QORVEX
-Intelligence in Every Charge. — EV Charging Demand & Profit Prediction Platform
+# QORVEX
+### Intelligence in Every Charge.
+**EV Charging Demand & Predictive Analytics Platform**
 
-Project Overview
-This repository implements an end-to-end Big Data Analytics project analyzing historical Electric Vehicle (EV) charging sessions from the City of Boulder, Colorado Open Data portal (referenced in Scientific Reports, 2026, DOI: 10.1038/s41598-026-79166-x).
+## Project Overview
 
-The project covers all eight parts required by the instructor's official Big Data Analytics Project brief:
+QORVEX is an end-to-end Big Data Analytics project focused on analyzing Electric Vehicle (EV) charging sessions to understand energy consumption patterns, charging demand, station utilization and predictive insights.
 
-Setup, HDFS, EDA, and PySpark (Steps 1.1–1.13)
-Analysis, SQL, Window Functions, Joins, and Text Case Study (Steps 2.1–2.10)
-Google BigQuery Sandbox and ETL (Steps 3.1–3.10)
-Machine Learning — Regression & Classification + Gradio Apps (Steps 4.1–4.8)
-Spark Structured Streaming with CSV files on HDFS (Steps 5.1–5.5)
-Data Quality Rules, Privacy Masking/Hashing, Bias & HDFS Permissions (Steps 6.1–6.5)
-Power BI Dashboards, DAX, Live Sheet & YouTube Sentiment (Steps 7.1–7.8)
-Final Report, Architecture Drawing, Poster, Slides & Viva (Steps 8.1–8.5)
-Current Stage
-Stage 1 Complete (Inspection, Dataset Verification, Requirements Checklist & Starter Script):
+The project uses historical EV charging data from the **City of Boulder, Colorado Open Data Portal** and combines big data processing, cloud analytics, machine learning and interactive visualization.
 
-Verified both reference PDFs (Approved Proposal + 14-page Instructor Brief).
-Verified the live official Boulder EV Charging Station Data endpoint (148,136 records, 50 unique stations, 2018–2023).
-Documented real data gaps (Port_Type has only Level 2, missing tariff/cost/comment columns, mixed US/ISO timestamp formats, 16,113 zero-energy rows, ObjectID resets).
-Created the runnable scripts/data_collection.py download & inspection script.
-Next stages will only begin after your confirmation and instructor sign-off where required.
+## Key Features
 
-Verified Software Environment (Instructor Exact Versions)
-Software	Required Version	Purpose
-Ubuntu on Windows	Ubuntu 22.04 (WSL)	Linux environment (username: yourfirstname)
-Java	OpenJDK 11	Required by Hadoop and Spark
-Hadoop	3.4.1 (HDFS only, single node)	Distributed storage (localhost:9000, Web UI 9870)
-PySpark	3.5.7	Distributed processing, MLlib, Structured Streaming
-NumPy	1.26.4	Numerical computing
-Pandas	2.2.3	Local EDA & CSV handling
-PyArrow	17.0.0	Parquet / Arrow interop
-Gradio	6.32.0	Local ML web apps (Step 4.8)
-pandas-gbq	0.35.3	BigQuery integration (Part 3)
-MySQL Community Server	Instructor-specified on Windows	Power BI relational source (Step 7.1)
-Power BI Desktop	Latest Windows Desktop	Interactive dashboards (Part 7)
-Planned Folder Structure
-EV_Charging_Big_Data_Project/
-├── README.md
-├── requirements.txt
+- EV charging data collection and preprocessing
+- Exploratory Data Analysis (EDA)
+- Distributed data processing using PySpark
+- Hadoop Distributed File System (HDFS)
+- Cloud data warehousing and SQL analysis with Google BigQuery
+- Machine Learning for energy consumption prediction
+- Spark Structured Streaming
+- Data quality analysis
+- YouTube comment sentiment analysis
+- Interactive Power BI dashboards
+- Web-based project visualization
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, JavaScript, TypeScript |
+| Big Data | Apache Hadoop, HDFS, Apache Spark, PySpark |
+| Cloud Analytics | Google BigQuery, Google Sheets |
+| Machine Learning | Scikit-learn |
+| Visualization | Power BI, Matplotlib, Seaborn |
+| Web Development | React, Vite, Tailwind CSS |
+| Development | Google Colab, GitHub |
+
+## Dataset
+
+**Primary Dataset:** Boulder EV Charging Station Sessions
+
+Source: City of Boulder Open Data Portal.
+
+The dataset contains historical EV charging session information, including station locations, charging duration, energy consumption, port types and environmental savings.
+
+A secondary YouTube comments dataset is used for sentiment analysis.
+
+## Project Workflow
+
+1. Data Collection and Preprocessing
+2. Exploratory Data Analysis
+3. Hadoop HDFS Storage
+4. PySpark Data Processing
+5. Google BigQuery SQL Analytics
+6. Machine Learning and Prediction
+7. Spark Structured Streaming
+8. Power BI Dashboard Development
+9. Sentiment Analysis
+10. Web Application Development
+
+## Machine Learning Results
+
+| Evaluation Metric | Result |
+|---|---:|
+| RMSE | 2.224859 |
+| R² Score | 0.735410 |
+
+These metrics represent the regression model's evaluation results.
+
+## Project Resources
+
+- **Live Website:** https://qorvex-zeta.vercel.app
+- **GitHub Repository:** https://github.com/ZayedZubair/QORVEX
+
+## Project Structure
+
+```text
+QORVEX/
 ├── data/
-│   ├── raw/                 # Original unmodified Boulder CSV download
-│   ├── processed/           # Cleaned datasets, station-hour demand table
-│   ├── simulated/           # Clearly labelled hypothetical fields (pending approval)
-│   ├── streaming/           # 20+ date-sorted CSV batches for Part 5
-│   └── output/              # Model outputs, summaries, exports
-├── notebooks/               # 01_EDA_Pandas.ipynb through 12_Streaming.ipynb
+├── notebooks/
 ├── scripts/
-│   ├── data_collection.py   # [Stage 1] Real API downloader & verifier
-│   ├── simulate_missing_columns.py
-│   ├── calculate_financial_metrics.py
-│   ├── streaming_producer.py
-│   ├── streaming_processor.py
-│   └── youtube_data_collection.py
 ├── sql/
-│   ├── create_tables.sql
-│   ├── analysis_queries.sql
-│   └── bigquery_queries.sql
 ├── models/
-│   ├── regression/
-│   └── classification/
-├── gradio_apps/
-│   ├── energy_prediction.py
-│   └── demand_classification.py
 ├── powerbi/
-│   └── dashboard_data/
 ├── documentation/
-│   ├── dataset_verification.md    # [Stage 1]
-│   ├── requirements_checklist.md  # [Stage 1]
-│   ├── project_report.md
-│   ├── data_dictionary.md
-│   ├── simulation_methodology.md
-│   ├── demand_methodology.md
-│   ├── financial_methodology.md
-│   ├── architecture.md
-│   └── viva_questions.md
-└── evidence/
-    └── README.md      
+├── evidence/
+├── website/
+└── README.md
+```
+
+*Folder names represent the intended organization; adjust them to match the actual repository.*
+
+## Objective
+
+The objective of QORVEX is to demonstrate how Big Data technologies, cloud analytics and machine learning can be applied to EV charging data to identify usage patterns, analyze demand and support data-driven decisions.
+
+## Disclaimer
+
+This project is an academic Big Data Analytics implementation using historical and analytical datasets. Predictions and estimated insights should not be interpreted as verified real-world charging revenue or operational forecasts.
+
+---
+
+**QORVEX — Intelligence in Every Charge.**
