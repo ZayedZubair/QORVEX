@@ -1,0 +1,28 @@
+# Exact Python package versions required by the IMSciences Big Data Analytics brief
+# Install inside your WSL Ubuntu 22.04 virtual environment named "bda":
+#   python3 -m venv ~/bda
+#   source ~/bda/bin/activate
+#   pip install -r requirements.txt
+
+pyspark==3.5.7
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==17.0.0
+gradio==6.32.0
+pandas-gbq==0.35.3
+
+# Google Cloud BigQuery & authentication libraries (Part 3)
+google-cloud-bigquery
+google-auth
+db-dtypes
+
+# Notebook, data files, visualization, HTTP & sentiment packages
+jupyter
+notebook
+openpyxl
+matplotlib
+seaborn
+plotly
+requests
+textblob
+wordcloud

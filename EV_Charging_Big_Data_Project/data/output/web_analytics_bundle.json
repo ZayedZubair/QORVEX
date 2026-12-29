@@ -1,0 +1,1056 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAtUtc": "2026-12-25T14:57:14.821998+00:00",
+  "sourceFile": "City of Boulder ArcGIS FeatureServer/0 (live verified download)",
+  "includesSimulatedColumns": false,
+  "kpis": {
+    "cleanedSessions": 148136,
+    "totalEnergyKwh": 1252719.65,
+    "avgEnergyKwh": 8.4566,
+    "zeroEnergySessions": 16113
+  },
+  "demand": {
+    "low": 23789,
+    "medium": 22616,
+    "high": 21215,
+    "p33ThresholdKwh": 9.624,
+    "p67ThresholdKwh": 20.857
+  },
+  "monthlyTrends": [
+    {
+      "period": "2018-01",
+      "sessions": 418,
+      "energyKwh": 2543.95
+    },
+    {
+      "period": "2018-02",
+      "sessions": 616,
+      "energyKwh": 4693.88
+    },
+    {
+      "period": "2018-03",
+      "sessions": 784,
+      "energyKwh": 5150.89
+    },
+    {
+      "period": "2018-04",
+      "sessions": 920,
+      "energyKwh": 6530.39
+    },
+    {
+      "period": "2018-05",
+      "sessions": 1242,
+      "energyKwh": 8520.86
+    },
+    {
+      "period": "2018-06",
+      "sessions": 1232,
+      "energyKwh": 7951.32
+    },
+    {
+      "period": "2018-07",
+      "sessions": 1062,
+      "energyKwh": 7316.84
+    },
+    {
+      "period": "2018-08",
+      "sessions": 1276,
+      "energyKwh": 8990.95
+    },
+    {
+      "period": "2018-09",
+      "sessions": 1264,
+      "energyKwh": 8401.59
+    },
+    {
+      "period": "2018-10",
+      "sessions": 1532,
+      "energyKwh": 11380.03
+    },
+    {
+      "period": "2018-11",
+      "sessions": 1438,
+      "energyKwh": 10816.99
+    },
+    {
+      "period": "2018-12",
+      "sessions": 1926,
+      "energyKwh": 13964.31
+    },
+    {
+      "period": "2019-01",
+      "sessions": 1814,
+      "energyKwh": 14191.01
+    },
+    {
+      "period": "2019-02",
+      "sessions": 1686,
+      "energyKwh": 13978.12
+    },
+    {
+      "period": "2019-03",
+      "sessions": 1528,
+      "energyKwh": 12732.07
+    },
+    {
+      "period": "2019-04",
+      "sessions": 1750,
+      "energyKwh": 13207.57
+    },
+    {
+      "period": "2019-05",
+      "sessions": 1844,
+      "energyKwh": 14849.87
+    },
+    {
+      "period": "2019-06",
+      "sessions": 1676,
+      "energyKwh": 12997.55
+    },
+    {
+      "period": "2019-07",
+      "sessions": 1872,
+      "energyKwh": 15259.93
+    },
+    {
+      "period": "2019-08",
+      "sessions": 1998,
+      "energyKwh": 16157.24
+    },
+    {
+      "period": "2019-09",
+      "sessions": 1892,
+      "energyKwh": 14992.94
+    },
+    {
+      "period": "2019-10",
+      "sessions": 1978,
+      "energyKwh": 15933.03
+    },
+    {
+      "period": "2019-11",
+      "sessions": 1790,
+      "energyKwh": 15096.35
+    },
+    {
+      "period": "2019-12",
+      "sessions": 1792,
+      "energyKwh": 14882.44
+    },
+    {
+      "period": "2020-01",
+      "sessions": 1886,
+      "energyKwh": 15950.77
+    },
+    {
+      "period": "2020-02",
+      "sessions": 1402,
+      "energyKwh": 11672.48
+    },
+    {
+      "period": "2020-03",
+      "sessions": 800,
+      "energyKwh": 5939.9
+    },
+    {
+      "period": "2020-04",
+      "sessions": 240,
+      "energyKwh": 2031.45
+    },
+    {
+      "period": "2020-05",
+      "sessions": 364,
+      "energyKwh": 3450.6
+    },
+    {
+      "period": "2020-06",
+      "sessions": 514,
+      "energyKwh": 4516.2
+    },
+    {
+      "period": "2020-07",
+      "sessions": 738,
+      "energyKwh": 6021.62
+    },
+    {
+      "period": "2020-08",
+      "sessions": 846,
+      "energyKwh": 6818.02
+    },
+    {
+      "period": "2020-09",
+      "sessions": 962,
+      "energyKwh": 7207.15
+    },
+    {
+      "period": "2020-10",
+      "sessions": 978,
+      "energyKwh": 7439.73
+    },
+    {
+      "period": "2020-11",
+      "sessions": 780,
+      "energyKwh": 6385.93
+    },
+    {
+      "period": "2020-12",
+      "sessions": 690,
+      "energyKwh": 5702.72
+    },
+    {
+      "period": "2021-01",
+      "sessions": 832,
+      "energyKwh": 6380.64
+    },
+    {
+      "period": "2021-02",
+      "sessions": 826,
+      "energyKwh": 6589.85
+    },
+    {
+      "period": "2021-03",
+      "sessions": 968,
+      "energyKwh": 8084.77
+    },
+    {
+      "period": "2021-04",
+      "sessions": 1356,
+      "energyKwh": 10159.55
+    },
+    {
+      "period": "2021-05",
+      "sessions": 1636,
+      "energyKwh": 12800.82
+    },
+    {
+      "period": "2021-06",
+      "sessions": 2188,
+      "energyKwh": 16355.22
+    },
+    {
+      "period": "2021-07",
+      "sessions": 2580,
+      "energyKwh": 21496.18
+    },
+    {
+      "period": "2021-08",
+      "sessions": 2518,
+      "energyKwh": 19907.97
+    },
+    {
+      "period": "2021-09",
+      "sessions": 2434,
+      "energyKwh": 19352.77
+    },
+    {
+      "period": "2021-10",
+      "sessions": 2420,
+      "energyKwh": 19731.03
+    },
+    {
+      "period": "2021-11",
+      "sessions": 1982,
+      "energyKwh": 18006.06
+    },
+    {
+      "period": "2021-12",
+      "sessions": 2110,
+      "energyKwh": 18426.39
+    },
+    {
+      "period": "2022-01",
+      "sessions": 2038,
+      "energyKwh": 20875.62
+    },
+    {
+      "period": "2022-02",
+      "sessions": 1910,
+      "energyKwh": 18446.53
+    },
+    {
+      "period": "2022-03",
+      "sessions": 2662,
+      "energyKwh": 24278.51
+    },
+    {
+      "period": "2022-04",
+      "sessions": 3024,
+      "energyKwh": 25539.79
+    },
+    {
+      "period": "2022-05",
+      "sessions": 3090,
+      "energyKwh": 27500.48
+    },
+    {
+      "period": "2022-06",
+      "sessions": 3500,
+      "energyKwh": 30711.11
+    },
+    {
+      "period": "2022-07",
+      "sessions": 3714,
+      "energyKwh": 30986.89
+    },
+    {
+      "period": "2022-08",
+      "sessions": 4058,
+      "energyKwh": 35914.08
+    },
+    {
+      "period": "2022-09",
+      "sessions": 3672,
+      "energyKwh": 32429.15
+    },
+    {
+      "period": "2022-10",
+      "sessions": 3774,
+      "energyKwh": 36090.38
+    },
+    {
+      "period": "2022-11",
+      "sessions": 3110,
+      "energyKwh": 29783.28
+    },
+    {
+      "period": "2022-12",
+      "sessions": 3102,
+      "energyKwh": 29703.37
+    },
+    {
+      "period": "2023-01",
+      "sessions": 3370,
+      "energyKwh": 31752.98
+    },
+    {
+      "period": "2023-02",
+      "sessions": 3604,
+      "energyKwh": 32421.68
+    },
+    {
+      "period": "2023-03",
+      "sessions": 3774,
+      "energyKwh": 35613.58
+    },
+    {
+      "period": "2023-04",
+      "sessions": 4394,
+      "energyKwh": 38590.06
+    },
+    {
+      "period": "2023-05",
+      "sessions": 4458,
+      "energyKwh": 39784.09
+    },
+    {
+      "period": "2023-06",
+      "sessions": 4866,
+      "energyKwh": 39489.11
+    },
+    {
+      "period": "2023-07",
+      "sessions": 5426,
+      "energyKwh": 44989.1
+    },
+    {
+      "period": "2023-08",
+      "sessions": 5462,
+      "energyKwh": 50539.36
+    },
+    {
+      "period": "2023-09",
+      "sessions": 2783,
+      "energyKwh": 22713.73
+    },
+    {
+      "period": "2023-10",
+      "sessions": 2592,
+      "energyKwh": 22418.98
+    },
+    {
+      "period": "2023-11",
+      "sessions": 2373,
+      "energyKwh": 21179.81
+    }
+  ],
+  "hourlyDemand": [
+    {
+      "hour": 0,
+      "sessions": 280,
+      "energyKwh": 3895.28,
+      "avgEnergyKwh": 13.912
+    },
+    {
+      "hour": 1,
+      "sessions": 210,
+      "energyKwh": 1985.68,
+      "avgEnergyKwh": 9.456
+    },
+    {
+      "hour": 2,
+      "sessions": 127,
+      "energyKwh": 2037.35,
+      "avgEnergyKwh": 16.042
+    },
+    {
+      "hour": 3,
+      "sessions": 82,
+      "energyKwh": 2102.43,
+      "avgEnergyKwh": 25.639
+    },
+    {
+      "hour": 4,
+      "sessions": 144,
+      "energyKwh": 1916.91,
+      "avgEnergyKwh": 13.312
+    },
+    {
+      "hour": 5,
+      "sessions": 1524,
+      "energyKwh": 13507.52,
+      "avgEnergyKwh": 8.863
+    },
+    {
+      "hour": 6,
+      "sessions": 4622,
+      "energyKwh": 38048.81,
+      "avgEnergyKwh": 8.232
+    },
+    {
+      "hour": 7,
+      "sessions": 6994,
+      "energyKwh": 69629.69,
+      "avgEnergyKwh": 9.956
+    },
+    {
+      "hour": 8,
+      "sessions": 12128,
+      "energyKwh": 140133.27,
+      "avgEnergyKwh": 11.555
+    },
+    {
+      "hour": 9,
+      "sessions": 10677,
+      "energyKwh": 106503.81,
+      "avgEnergyKwh": 9.975
+    },
+    {
+      "hour": 10,
+      "sessions": 10772,
+      "energyKwh": 90449.85,
+      "avgEnergyKwh": 8.397
+    },
+    {
+      "hour": 11,
+      "sessions": 11758,
+      "energyKwh": 90360.21,
+      "avgEnergyKwh": 7.685
+    },
+    {
+      "hour": 12,
+      "sessions": 12571,
+      "energyKwh": 97064.51,
+      "avgEnergyKwh": 7.721
+    },
+    {
+      "hour": 13,
+      "sessions": 11675,
+      "energyKwh": 85062.16,
+      "avgEnergyKwh": 7.286
+    },
+    {
+      "hour": 14,
+      "sessions": 9947,
+      "energyKwh": 71760.78,
+      "avgEnergyKwh": 7.214
+    },
+    {
+      "hour": 15,
+      "sessions": 10273,
+      "energyKwh": 71729.22,
+      "avgEnergyKwh": 6.982
+    },
+    {
+      "hour": 16,
+      "sessions": 10814,
+      "energyKwh": 78960.16,
+      "avgEnergyKwh": 7.302
+    },
+    {
+      "hour": 17,
+      "sessions": 12246,
+      "energyKwh": 94640.74,
+      "avgEnergyKwh": 7.728
+    },
+    {
+      "hour": 18,
+      "sessions": 9822,
+      "energyKwh": 76597.33,
+      "avgEnergyKwh": 7.799
+    },
+    {
+      "hour": 19,
+      "sessions": 6140,
+      "energyKwh": 50324.42,
+      "avgEnergyKwh": 8.196
+    },
+    {
+      "hour": 20,
+      "sessions": 2800,
+      "energyKwh": 28957.03,
+      "avgEnergyKwh": 10.342
+    },
+    {
+      "hour": 21,
+      "sessions": 1385,
+      "energyKwh": 19464.57,
+      "avgEnergyKwh": 14.054
+    },
+    {
+      "hour": 22,
+      "sessions": 718,
+      "energyKwh": 11184.72,
+      "avgEnergyKwh": 15.578
+    },
+    {
+      "hour": 23,
+      "sessions": 427,
+      "energyKwh": 6403.21,
+      "avgEnergyKwh": 14.996
+    }
+  ],
+  "stationMetrics": [
+    {
+      "stationName": "BOULDER / N BOULDER REC 1",
+      "operator": "BOULDER",
+      "zipCode": "80304",
+      "sessions": 16278,
+      "energyKwh": 143720.43,
+      "avgEnergyKwh": 8.829,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "BOULDER / BASELINE ST1",
+      "operator": "BOULDER",
+      "zipCode": "80302",
+      "sessions": 13458,
+      "energyKwh": 112049.42,
+      "avgEnergyKwh": 8.326,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / CARPENTER PARK1",
+      "operator": "BOULDER",
+      "zipCode": "80303",
+      "sessions": 11823,
+      "energyKwh": 90916.8,
+      "avgEnergyKwh": 7.69,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / REC CENTER ST2",
+      "operator": "BOULDER",
+      "zipCode": "80305",
+      "sessions": 7617,
+      "energyKwh": 78946.49,
+      "avgEnergyKwh": 10.365,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1100WALNUT1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 8302,
+      "energyKwh": 67900.68,
+      "avgEnergyKwh": 8.179,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / CARPENTER PARK2",
+      "operator": "BOULDER",
+      "zipCode": "80303",
+      "sessions": 9164,
+      "energyKwh": 64619.79,
+      "avgEnergyKwh": 7.051,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1000WALNUT1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 6738,
+      "energyKwh": 64107.76,
+      "avgEnergyKwh": 9.514,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / EAST REC",
+      "operator": "BOULDER",
+      "zipCode": "80303",
+      "sessions": 9056,
+      "energyKwh": 62717.77,
+      "avgEnergyKwh": 6.926,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1104 SPRUCE1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 7802,
+      "energyKwh": 59542.66,
+      "avgEnergyKwh": 7.632,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / ATRIUM ST1",
+      "operator": "BOULDER",
+      "zipCode": "80302",
+      "sessions": 6671,
+      "energyKwh": 45838.64,
+      "avgEnergyKwh": 6.871,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1400 WALNUT1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 3196,
+      "energyKwh": 44656.99,
+      "avgEnergyKwh": 13.973,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "BOULDER / VALMONT ST2",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 5248,
+      "energyKwh": 41859.86,
+      "avgEnergyKwh": 7.976,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1500PEARL2",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 4098,
+      "energyKwh": 39200.32,
+      "avgEnergyKwh": 9.566,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / BOULDER JCTN",
+      "operator": "COMM VITALITY",
+      "zipCode": "80301",
+      "sessions": 3706,
+      "energyKwh": 33142.47,
+      "avgEnergyKwh": 8.943,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / REC CENTER ST1",
+      "operator": "BOULDER",
+      "zipCode": "80305",
+      "sessions": 4732,
+      "energyKwh": 32803.48,
+      "avgEnergyKwh": 6.932,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1000WALNUT2",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 3862,
+      "energyKwh": 31262.8,
+      "avgEnergyKwh": 8.095,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / VALMONT ST1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 3331,
+      "energyKwh": 30746.46,
+      "avgEnergyKwh": 9.23,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / ALPINE ST1",
+      "operator": "BOULDER",
+      "zipCode": "80304",
+      "sessions": 2753,
+      "energyKwh": 27250.45,
+      "avgEnergyKwh": 9.898,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / AIRPORT ST1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 2012,
+      "energyKwh": 25623.85,
+      "avgEnergyKwh": 12.736,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 1500PEARL1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 3432,
+      "energyKwh": 25294.6,
+      "avgEnergyKwh": 7.37,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / FACILITIES ST1",
+      "operator": "BOULDER",
+      "zipCode": "80302",
+      "sessions": 2305,
+      "energyKwh": 17930.31,
+      "avgEnergyKwh": 7.779,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1104 SPRUCE1",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 1392,
+      "energyKwh": 11756.94,
+      "avgEnergyKwh": 8.446,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / RESERVOIR ST1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 1432,
+      "energyKwh": 11152.27,
+      "avgEnergyKwh": 7.788,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1100WALNUT1",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 1169,
+      "energyKwh": 11005.96,
+      "avgEnergyKwh": 9.415,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1500PEARL2",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 1037,
+      "energyKwh": 10478.27,
+      "avgEnergyKwh": 10.104,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / BOULDER PARK S2",
+      "operator": "BOULDER",
+      "zipCode": "80302",
+      "sessions": 1193,
+      "energyKwh": 10228.05,
+      "avgEnergyKwh": 8.573,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / BOULDER PARK S1",
+      "operator": "BOULDER",
+      "zipCode": "80302",
+      "sessions": 972,
+      "energyKwh": 7680.94,
+      "avgEnergyKwh": 7.902,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / ANNEX ST1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 503,
+      "energyKwh": 7676.15,
+      "avgEnergyKwh": 15.261,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "BOULDER / JUNCTION ST1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 968,
+      "energyKwh": 7576.98,
+      "avgEnergyKwh": 7.827,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1000WALNUT1",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 719,
+      "energyKwh": 6979.27,
+      "avgEnergyKwh": 9.707,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / RESERVOIR ST2",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 620,
+      "energyKwh": 5208.99,
+      "avgEnergyKwh": 8.402,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1500PEARL1",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 493,
+      "energyKwh": 4003.24,
+      "avgEnergyKwh": 8.12,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1000WALNUT2",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 376,
+      "energyKwh": 3876.19,
+      "avgEnergyKwh": 10.309,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 1400 WALNUT1",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 350,
+      "energyKwh": 3401.46,
+      "avgEnergyKwh": 9.718,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDERJUNCTION / JUNCTION ST1",
+      "operator": "BOULDERJUNCTION",
+      "zipCode": "80301",
+      "sessions": 384,
+      "energyKwh": 3322.85,
+      "avgEnergyKwh": 8.653,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 2200 BROADWAY1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80302",
+      "sessions": 308,
+      "energyKwh": 1850.27,
+      "avgEnergyKwh": 6.007,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / OSMP FLEET 2",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 169,
+      "energyKwh": 1717.16,
+      "avgEnergyKwh": 10.161,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / OSMP FLEET 1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 225,
+      "energyKwh": 1490.02,
+      "avgEnergyKwh": 6.622,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "COMM VITALITY / 5050 PEARL 1",
+      "operator": "COMM VITALITY",
+      "zipCode": "80301",
+      "sessions": 88,
+      "energyKwh": 801.55,
+      "avgEnergyKwh": 9.109,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E8",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 30,
+      "energyKwh": 650.69,
+      "avgEnergyKwh": 21.69,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E4",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 26,
+      "energyKwh": 649.55,
+      "avgEnergyKwh": 24.983,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "MUNICIPAL SC / 2200 BROADWAY1",
+      "operator": "MUNICIPAL SC",
+      "zipCode": "80302",
+      "sessions": 58,
+      "energyKwh": 444.85,
+      "avgEnergyKwh": 7.67,
+      "dominantDemand": "Medium Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E2",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 5,
+      "energyKwh": 223.46,
+      "avgEnergyKwh": 44.692,
+      "dominantDemand": "High Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E6",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 10,
+      "energyKwh": 156.05,
+      "avgEnergyKwh": 15.605,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E7",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 8,
+      "energyKwh": 114.81,
+      "avgEnergyKwh": 14.351,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E3",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 3,
+      "energyKwh": 74.98,
+      "avgEnergyKwh": 24.992,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 4,
+      "energyKwh": 35.62,
+      "avgEnergyKwh": 8.906,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / MSC E2",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 5,
+      "energyKwh": 21.16,
+      "avgEnergyKwh": 4.233,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / FLT MNT E5",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 4,
+      "energyKwh": 9.5,
+      "avgEnergyKwh": 2.376,
+      "dominantDemand": "Low Demand"
+    },
+    {
+      "stationName": "BOULDER / MSC E1",
+      "operator": "BOULDER",
+      "zipCode": "80301",
+      "sessions": 1,
+      "energyKwh": 0.4,
+      "avgEnergyKwh": 0.403,
+      "dominantDemand": "Low Demand"
+    }
+  ],
+  "dataQuality": {
+    "rules": [
+      {
+        "ruleId": "DQ-01",
+        "category": "Missing",
+        "description": "Null or empty Station_Name",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-02",
+        "category": "Missing",
+        "description": "Null or empty Start_Date___Time",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-03",
+        "category": "Missing",
+        "description": "Null or empty End_Date___Time",
+        "violations": 4
+      },
+      {
+        "ruleId": "DQ-04",
+        "category": "Duplicate",
+        "description": "Duplicate ObjectId2 primary key",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-05",
+        "category": "Duplicate",
+        "description": "Duplicate session tuple (Station, Start, End, Energy)",
+        "violations": 56386
+      },
+      {
+        "ruleId": "DQ-06",
+        "category": "Range",
+        "description": "Negative Energy_kWh (< 0)",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-07",
+        "category": "Range",
+        "description": "Zero Energy_kWh (= 0)",
+        "violations": 16113
+      },
+      {
+        "ruleId": "DQ-08",
+        "category": "Range",
+        "description": "Unrealistic single-session energy (> 150 kWh on Level 2)",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-09",
+        "category": "Date",
+        "description": "Session End_Timestamp before Start_Timestamp",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-10",
+        "category": "Date",
+        "description": "Out-of-range Start year (< 2018 or > 2023)",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-11",
+        "category": "Domain",
+        "description": "ZIP code outside Boulder range (80301\u201380305)",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-12",
+        "category": "Consistency",
+        "description": "Charging time exceeds total plug-in duration",
+        "violations": 0
+      },
+      {
+        "ruleId": "DQ-13",
+        "category": "Format",
+        "description": "Invalid or unrecognized timestamp format",
+        "violations": 0
+      }
+    ]
+  }
+}

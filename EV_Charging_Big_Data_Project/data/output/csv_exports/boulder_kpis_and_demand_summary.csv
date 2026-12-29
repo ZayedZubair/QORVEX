@@ -1,0 +1,14 @@
+section,metric,value
+meta,schemaVersion,1.0.0
+meta,generatedAtUtc,2026-12-25T14:57:14.821998+00:00
+meta,sourceFile,City of Boulder ArcGIS FeatureServer/0 (live verified download)
+meta,includesSimulatedColumns,False
+kpis,cleanedSessions,148136
+kpis,totalEnergyKwh,1252719.65
+kpis,avgEnergyKwh,8.4566
+kpis,zeroEnergySessions,16113
+demand,low,23789
+demand,medium,22616
+demand,high,21215
+demand,p33ThresholdKwh,9.624
+demand,p67ThresholdKwh,20.857

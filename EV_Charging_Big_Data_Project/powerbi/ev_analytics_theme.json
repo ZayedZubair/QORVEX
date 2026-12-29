@@ -1,0 +1,36 @@
+{
+  "name": "QORVEX — Intelligence in Every Charge.",
+  "dataColors": [
+    "#0F2942",
+    "#2563EB",
+    "#15803D",
+    "#B91C1C",
+    "#D97706",
+    "#475569",
+    "#0EA5E9",
+    "#64748B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#2563EB",
+  "good": "#15803D",
+  "bad": "#B91C1C",
+  "neutral": "#D97706",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#0F2942"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 10,
+      "color": "#0F172A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Bold",
+      "fontSize": 22,
+      "color": "#0F2942"
+    }
+  }
+}

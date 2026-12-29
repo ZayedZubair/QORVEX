@@ -1,0 +1,95 @@
+{
+  "audit_timestamp_utc": "2026-12-26T09:43:55.587657+00:00",
+  "verification_engine": "stdlib csv (pandas not installed in current Python environment)",
+  "pandas_verified_shape": null,
+  "source_endpoint": "https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Electric_Vehicle_Charging_Station_Data/FeatureServer/0",
+  "license": "CC0 (Creative Commons Zero / Public Domain)",
+  "research_reference": "https://www.nature.com/articles/s41598-026-79166-x",
+  "rows": 148136,
+  "columns": 17,
+  "column_names": [
+    "Station_Name",
+    "Address",
+    "City",
+    "State_Province",
+    "Zip_Postal_Code",
+    "Start_Date___Time",
+    "Start_Time_Zone",
+    "End_Date___Time",
+    "End_Time_Zone",
+    "Total_Duration__hh_mm_ss_",
+    "Charging_Time__hh_mm_ss_",
+    "Energy__kWh_",
+    "GHG_Savings__kg_",
+    "Gasoline_Savings__gallons_",
+    "Port_Type",
+    "ObjectID",
+    "ObjectId2"
+  ],
+  "raw_dtypes_note": "All FeatureServer attributes are served as strings except ObjectId2 (OID).",
+  "date_range_start": {
+    "min": "2018-01-01 17:49:00",
+    "max": "2023-11-30 23:27:00"
+  },
+  "timestamp_formats": {
+    "us_slash_M_D_YYYY_H_MM": 140320,
+    "iso_YYYY_MM_DD_HH_MM_SS": 7816,
+    "other_or_unmatched": 0
+  },
+  "unique_counts": {
+    "Station_Name": 50,
+    "Address": 27,
+    "City": 1,
+    "State_Province": 1,
+    "Zip_Postal_Code": 5,
+    "Port_Type": 1
+  },
+  "distinct_port_types": [
+    "Level 2"
+  ],
+  "distinct_zip_codes": [
+    "80301",
+    "80302",
+    "80303",
+    "80304",
+    "80305"
+  ],
+  "station_operator_prefixes": {
+    "BOULDER": 100626,
+    "COMM VITALITY": 41532,
+    "MUNICIPAL SC": 5594,
+    "BOULDERJUNCTION": 384
+  },
+  "missing_values_per_column": {
+    "Station_Name": 0,
+    "Address": 0,
+    "City": 0,
+    "State_Province": 0,
+    "Zip_Postal_Code": 0,
+    "Start_Date___Time": 0,
+    "Start_Time_Zone": 0,
+    "End_Date___Time": 4,
+    "End_Time_Zone": 0,
+    "Total_Duration__hh_mm_ss_": 0,
+    "Charging_Time__hh_mm_ss_": 0,
+    "Energy__kWh_": 0,
+    "GHG_Savings__kg_": 0,
+    "Gasoline_Savings__gallons_": 0,
+    "Port_Type": 0,
+    "ObjectID": 0,
+    "ObjectId2": 0
+  },
+  "duplicates": {
+    "exact_rows_excluding_ObjectId2": 56036,
+    "matching_station_start_end_energy": 56386
+  },
+  "energy_kwh_audit": {
+    "zero_energy_sessions": 16113,
+    "negative_energy_sessions": 0,
+    "non_numeric_or_missing": 0,
+    "total_kwh": 1252719.654,
+    "min_kwh": 0.0,
+    "max_kwh": 92.691,
+    "mean_kwh": 8.4566
+  }
+}

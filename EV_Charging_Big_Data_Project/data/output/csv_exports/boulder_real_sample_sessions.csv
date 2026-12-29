@@ -1,0 +1,4 @@
+ObjectId2,ObjectID,Station_Name,Address,Zip_Postal_Code,Start_Date___Time,End_Date___Time,Total_Duration__hh_mm_ss_,Charging_Time__hh_mm_ss_,Energy__kWh_,Port_Type
+1,0,BOULDER / JUNCTION ST1,2280 Junction Pl,80301,1/1/2018 17:49,1/1/2018 19:52,2:03:02,2:02:44,6.504,Level 2
+2,1,BOULDER / JUNCTION ST1,2280 Junction Pl,80301,1/2/2018 8:52,1/2/2018 9:16,0:24:34,0:24:19,2.481,Level 2
+148136,77941,BOULDER / FACILITIES ST1,1745 14th street,80302,11/30/2023 23:27,12/1/2023 9:02,9:35:17,3:50:19,17.755,Level 2

@@ -1,0 +1,14 @@
+ruleId,category,description,violations
+DQ-01,Missing,Null or empty Station_Name,0
+DQ-02,Missing,Null or empty Start_Date___Time,0
+DQ-03,Missing,Null or empty End_Date___Time,4
+DQ-04,Duplicate,Duplicate ObjectId2 primary key,0
+DQ-05,Duplicate,"Duplicate session tuple (Station, Start, End, Energy)",56386
+DQ-06,Range,Negative Energy_kWh (< 0),0
+DQ-07,Range,Zero Energy_kWh (= 0),16113
+DQ-08,Range,Unrealistic single-session energy (> 150 kWh on Level 2),0
+DQ-09,Date,Session End_Timestamp before Start_Timestamp,0
+DQ-10,Date,Out-of-range Start year (< 2018 or > 2023),0
+DQ-11,Domain,ZIP code outside Boulder range (80301–80305),0
+DQ-12,Consistency,Charging time exceeds total plug-in duration,0
+DQ-13,Format,Invalid or unrecognized timestamp format,0

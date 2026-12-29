@@ -1,0 +1,6 @@
+{
+  "name": "QORVEX",
+  "description": "QORVEX — Intelligence in Every Charge. AI-powered EV Charging Demand & Profit Prediction platform combining Big Data Analytics, Machine Learning, predictive intelligence, and business analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
