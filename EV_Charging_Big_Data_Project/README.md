@@ -104,28 +104,8 @@ EV_Charging_Big_Data_Project/
 ```
 
 ---
-
-## How to Run Stage 1 Locally (Windows + WSL Ubuntu 22.04)
-
-```bash
-# 1. Create and activate your virtual environment named bda
-python3 -m venv ~/bda
-source ~/bda/bin/activate
-
-# 2. Install exact required Python packages
-pip install -r requirements.txt
-
-# 3. Download the real 148,136-record Boulder dataset and print audit stats
-python3 scripts/data_collection.py
-```
-
-The script downloads records directly from the official City of Boulder ArcGIS FeatureServer in paginated batches of 1,000, writes `data/raw/boulder_ev_charging_raw.csv`, and prints/saves a JSON inspection report to `data/output/raw_dataset_audit.json`.
+ites `data/raw/boulder_ev_charging_raw.csv`, and prints/saves a JSON inspection report to `data/output/raw_dataset_audit.json`.
 
 ---
 
-## Important Integrity Note
 
-- Never commit passwords, API keys, service-account JSON files, or real personal information.
-- Always add your instructor-assigned **personal part code** as the first comment line of every notebook and script once assigned.
-- Commit after every single step using `"Step X.Y - short description"`.
-- No fake screenshots, job IDs, or simulated numbers presented as real.
